@@ -409,6 +409,64 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
             
         </li>
     
+        <li data-namespace="a.b" data-schemas="a.b.InnerRecord,InheritedStatus">
+            <p class="namespace">a.b</p>
+            
+                
+                    <ul class="schema" data-schema="a.b.InnerRecord">
+                        <li>
+                            <a href="#/schema/a.b.InnerRecord" title="a.b.InnerRecord">
+                                <span class="type-name">a.b.InnerRecord</span>
+                                
+                                
+                                
+                            </a>
+                        </li>
+                    </ul>
+                
+                    <ul class="schema" data-schema="InheritedStatus">
+                        <li>
+                            <a href="#/schema/a.b.InheritedStatus" title="a.b.InheritedStatus">
+                                <span class="type-name">InheritedStatus</span>
+                                 <span class="badge text-bg-secondary">Enum</span> 
+                                
+                                
+                            </a>
+                        </li>
+                    </ul>
+                
+            
+        </li>
+    
+        <li data-namespace="a.full" data-schemas="a.full.Name,Understanding">
+            <p class="namespace">a.full</p>
+            
+                
+                    <ul class="schema" data-schema="a.full.Name">
+                        <li>
+                            <a href="#/schema/a.full.Name" title="a.full.Name">
+                                <span class="type-name">a.full.Name</span>
+                                
+                                
+                                
+                            </a>
+                        </li>
+                    </ul>
+                
+                    <ul class="schema" data-schema="Understanding">
+                        <li>
+                            <a href="#/schema/a.full.Understanding" title="a.full.Understanding">
+                                <span class="type-name">Understanding</span>
+                                 <span class="badge text-bg-secondary">Enum</span> 
+                                
+                                
+                            </a>
+                        </li>
+                    </ul>
+                
+            
+        </li>
+    
         <li data-namespace="com.acme.core.schema" data-schemas="ThetaRecord">
             <p class="namespace">com.acme.core.schema</p>
             
@@ -4333,9 +4391,20 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
             
         </li>
     
-        <li data-namespace="com.example.names" data-schemas="Container">
+        <li data-namespace="com.example.names" data-schemas="com.example.names.DottedFullname,Container">
             <p class="namespace">com.example.names</p>
             
+                
+                    <ul class="schema" data-schema="com.example.names.DottedFullname">
+                        <li>
+                            <a href="#/schema/com.example.names.DottedFullname" title="com.example.names.DottedFullname">
+                                <span class="type-name">com.example.names.DottedFullname</span>
+                                
+                                
+                                
+                            </a>
+                        </li>
+                    </ul>
                 
                     <ul class="schema" data-schema="Container">
                         <li>
@@ -6260,75 +6329,6 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
                         <li>
                             <a href="#/schema/explicit.Simple" title="explicit.Simple">
                                 <span class="type-name">Simple</span>
-                                
-                                
-                                
-                            </a>
-                        </li>
-                    </ul>
-                
-            
-        </li>
-    
-        <li data-namespace="ignored" data-schemas="a.b.InnerRecord,a.full.Name,InheritedStatus,Understanding">
-            <p class="namespace">ignored</p>
-            
-                
-                    <ul class="schema" data-schema="a.b.InnerRecord">
-                        <li>
-                            <a href="#/schema/a.b.InnerRecord" title="a.b.InnerRecord">
-                                <span class="type-name">a.b.InnerRecord</span>
-                                
-                                
-                                
-                            </a>
-                        </li>
-                    </ul>
-                
-                    <ul class="schema" data-schema="a.full.Name">
-                        <li>
-                            <a href="#/schema/a.full.Name" title="a.full.Name">
-                                <span class="type-name">a.full.Name</span>
-                                
-                                
-                                
-                            </a>
-                        </li>
-                    </ul>
-                
-                    <ul class="schema" data-schema="InheritedStatus">
-                        <li>
-                            <a href="#/schema/ignored.InheritedStatus" title="ignored.InheritedStatus">
-                                <span class="type-name">InheritedStatus</span>
-                                 <span class="badge text-bg-secondary">Enum</span> 
-                                
-                                
-                            </a>
-                        </li>
-                    </ul>
-                
-                    <ul class="schema" data-schema="Understanding">
-                        <li>
-                            <a href="#/schema/ignored.Understanding" title="ignored.Understanding">
-                                <span class="type-name">Understanding</span>
-                                 <span class="badge text-bg-secondary">Enum</span> 
-                                
-                                
-                            </a>
-                        </li>
-                    </ul>
-                
-            
-        </li>
-    
-        <li data-namespace="ignored.namespace" data-schemas="com.example.names.DottedFullname">
-            <p class="namespace">ignored.namespace</p>
-            
-                
-                    <ul class="schema" data-schema="com.example.names.DottedFullname">
-                        <li>
-                            <a href="#/schema/com.example.names.DottedFullname" title="com.example.names.DottedFullname">
-                                <span class="type-name">com.example.names.DottedFullname</span>
                                 
                                 
                                 
@@ -27485,7 +27485,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 
 </section>
 <section data-route="#/file/schemas%2Fnames%2Fdotted_fullname_record.avsc" hidden>
-<h2 class="namespace">ignored.namespace</h2>
+<h2 class="namespace">com.example.names</h2>
 <h1 class="type-name">com.example.names.DottedFullname</h1>
 
 <div class="type-details">
@@ -61793,7 +61793,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 
 </section>
 <section data-route="#/schema/schemas%2Fnames%2Fdotted_fullname_record.avsc/com.example.names.DottedFullname" hidden>
-<h2 class="namespace">ignored.namespace</h2>
+<h2 class="namespace">com.example.names</h2>
 <h1 class="type-name">com.example.names.DottedFullname</h1>
 
 <div class="type-details">
@@ -62919,7 +62919,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 
 </section>
 <section data-route="#/schema/schemas%2Fnames%2Fspec_namespace_example.avsc/a.full.Name" hidden>
-<h2 class="namespace">ignored</h2>
+<h2 class="namespace">a.full</h2>
 <h1 class="type-name">a.full.Name</h1>
 
 <div class="type-details">
@@ -62946,7 +62946,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
             <tbody>
             
                 <tr>
-                    <td class="type"><a href="#/schema/schemas%2Fnames%2Fspec_namespace_example.avsc/ignored.Understanding">Understanding</a></td>
+                    <td class="type"><a href="#/schema/schemas%2Fnames%2Fspec_namespace_example.avsc/a.full.Understanding">Understanding</a></td>
                     <td class="field">inheritNamespace</td>
                     <td class="field-doc">&quot;d&quot;</td>
                     <td class="field-doc"></td>
@@ -62973,8 +62973,8 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 </div>
 
 </section>
-<section data-route="#/schema/schemas%2Fnames%2Fspec_namespace_example.avsc/ignored.Understanding" hidden>
-<h2 class="namespace">ignored</h2>
+<section data-route="#/schema/schemas%2Fnames%2Fspec_namespace_example.avsc/a.full.Understanding" hidden>
+<h2 class="namespace">a.full</h2>
 <h1 class="type-name">Understanding</h1>
 
 <div class="type-details">
@@ -74143,7 +74143,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 
 </section>
 <section data-route="#/schema/schemas%2Frecords%2Fnamespace_inheritance.avsc/a.b.InnerRecord" hidden>
-<h2 class="namespace">ignored</h2>
+<h2 class="namespace">a.b</h2>
 <h1 class="type-name">a.b.InnerRecord</h1>
 
 <div class="type-details">
@@ -74170,7 +74170,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
             <tbody>
             
                 <tr>
-                    <td class="type"><a href="#/schema/schemas%2Frecords%2Fnamespace_inheritance.avsc/ignored.InheritedStatus">InheritedStatus</a></td>
+                    <td class="type"><a href="#/schema/schemas%2Frecords%2Fnamespace_inheritance.avsc/a.b.InheritedStatus">InheritedStatus</a></td>
                     <td class="field">inheritedEnum</td>
                     <td class="field-doc">&quot;YES&quot;</td>
                     <td class="field-doc"></td>
@@ -74197,8 +74197,8 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 </div>
 
 </section>
-<section data-route="#/schema/schemas%2Frecords%2Fnamespace_inheritance.avsc/ignored.InheritedStatus" hidden>
-<h2 class="namespace">ignored</h2>
+<section data-route="#/schema/schemas%2Frecords%2Fnamespace_inheritance.avsc/a.b.InheritedStatus" hidden>
+<h2 class="namespace">a.b</h2>
 <h1 class="type-name">InheritedStatus</h1>
 
 <div class="type-details">
@@ -103039,7 +103039,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 
 </section>
 <section data-route="#/schema/com.example.names.DottedFullname" hidden>
-<h2 class="namespace">ignored.namespace</h2>
+<h2 class="namespace">com.example.names</h2>
 <h1 class="type-name">com.example.names.DottedFullname</h1>
 
 <div class="type-details">
@@ -104627,7 +104627,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 
 </section>
 <section data-route="#/schema/a.full.Name" hidden>
-<h2 class="namespace">ignored</h2>
+<h2 class="namespace">a.full</h2>
 <h1 class="type-name">a.full.Name</h1>
 
 <div class="type-details">
@@ -104675,7 +104675,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
             <tbody>
             
                 <tr>
-                    <td class="type"><a href="#/schema/schemas%2Fnames%2Fspec_namespace_example.avsc/ignored.Understanding">Understanding</a></td>
+                    <td class="type"><a href="#/schema/schemas%2Fnames%2Fspec_namespace_example.avsc/a.full.Understanding">Understanding</a></td>
                     <td class="field">inheritNamespace</td>
                     <td class="field-doc">&quot;d&quot;</td>
                     <td class="field-doc"></td>
@@ -104703,8 +104703,8 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 </div>
 
 </section>
-<section data-route="#/schema/ignored.Understanding" hidden>
-<h2 class="namespace">ignored</h2>
+<section data-route="#/schema/a.full.Understanding" hidden>
+<h2 class="namespace">a.full</h2>
 <h1 class="type-name">Understanding</h1>
 
 <div class="type-details">
@@ -118205,7 +118205,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 
 </section>
 <section data-route="#/schema/a.b.InnerRecord" hidden>
-<h2 class="namespace">ignored</h2>
+<h2 class="namespace">a.b</h2>
 <h1 class="type-name">a.b.InnerRecord</h1>
 
 <div class="type-details">
@@ -118253,7 +118253,7 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
             <tbody>
             
                 <tr>
-                    <td class="type"><a href="#/schema/schemas%2Frecords%2Fnamespace_inheritance.avsc/ignored.InheritedStatus">InheritedStatus</a></td>
+                    <td class="type"><a href="#/schema/schemas%2Frecords%2Fnamespace_inheritance.avsc/a.b.InheritedStatus">InheritedStatus</a></td>
                     <td class="field">inheritedEnum</td>
                     <td class="field-doc">&quot;YES&quot;</td>
                     <td class="field-doc"></td>
@@ -118281,8 +118281,8 @@ function AvroDoc(){}(function(){var u=null,d=null,a=null,i=null,s=null,f=new Map
 </div>
 
 </section>
-<section data-route="#/schema/ignored.InheritedStatus" hidden>
-<h2 class="namespace">ignored</h2>
+<section data-route="#/schema/a.b.InheritedStatus" hidden>
+<h2 class="namespace">a.b</h2>
 <h1 class="type-name">InheritedStatus</h1>
 
 <div class="type-details">
